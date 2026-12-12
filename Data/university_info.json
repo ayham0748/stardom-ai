@@ -1,0 +1,403 @@
+{
+  "metadata": {
+    "university": "Stardom University",
+    "source_type": "official_university_website",
+    "base_url": "https://stardomuniversity.edu.eu/",
+    "extracted_on": "2026-11-16",
+    "language": "English",
+    "note": "Facts below are transcribed from the university website. Verify time-sensitive information against the source before answering. If a page does not provide a detail, the chatbot must say it is not specified and refer the user to the relevant department.",
+    "is_demo": false
+  },
+  "university_overview": {
+    "description": "Stardom University describes its learning experience as fully online, with students accessing learning materials and university services through digital platforms.",
+    "academic_system": "Semester-based academic calendar, with up to three academic semesters per year.",
+    "faculties": [
+      "Business Administration",
+      "Information Technology and Computer Science",
+      "Education",
+      "Media and Electronic Publishing",
+      "Legal Studies",
+      "Islamic Studies",
+      "Arts and Languages"
+    ],
+    "source_url": "https://stardomuniversity.edu.eu/faqs/"
+  },
+  "academic_programs": {
+    "bachelor_programs": [
+      {
+        "faculty": "Business Administration",
+        "name": "Financial Technology Engineering (FinTech)"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Human Resource Management"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Healthcare Management"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Accounting"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Sports Management",
+        "verification_note": "The source page formatting combines this title with Accounting; confirm exact separation with the university."
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Management Information Systems"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Business Administration"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Logistics and Supply Chain Management"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Global Tourism and Hospitality Management"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Digital Marketing and E-Commerce"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Banking and Financial Services Management"
+      },
+      {
+        "faculty": "Business Administration",
+        "name": "Business Technology and Artificial Intelligence"
+      },
+      {
+        "faculty": "Information Technology and Computing",
+        "name": "Artificial Intelligence"
+      },
+      {
+        "faculty": "Information Technology and Computing",
+        "name": "Graphic Design"
+      },
+      {
+        "faculty": "Information Technology and Computing",
+        "name": "Cybersecurity"
+      },
+      {
+        "faculty": "Information Technology and Computing",
+        "name": "Software Engineering"
+      },
+      {
+        "faculty": "Information Technology and Computing",
+        "name": "Computer Science"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Real Estate and Valuation Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "International Organizations and Courts Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Human Rights Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Sports Law and Sports Arbitration"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Media Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Medical and Health Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Cybercrime Investigation and Security Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Artificial Intelligence and Digital Law"
+      },
+      {
+        "faculty": "Legal Studies",
+        "name": "Commercial Arbitration and Corporate Law"
+      },
+      {
+        "faculty": "Education",
+        "name": "Educational Technology"
+      },
+      {
+        "faculty": "Education",
+        "name": "Early Childhood Education"
+      },
+      {
+        "faculty": "Education",
+        "name": "Educational Psychology"
+      },
+      {
+        "faculty": "Media and Electronic Publishing",
+        "name": "Digital Media and Artificial Intelligence"
+      },
+      {
+        "faculty": "Arts and Languages",
+        "name": "Arabic Language and Literature"
+      },
+      {
+        "faculty": "Arts and Languages",
+        "name": "English Language and Literature"
+      },
+      {
+        "faculty": "Arts and Languages",
+        "name": "Sociology and Social Work"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Islamic Studies (Arabic Language)"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Fiqh and Usul Al-Fiqh"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Quranic Recitations"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Islamic Studies (English Language)"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Family Reform and Counseling"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Sharia Judiciary"
+      },
+      {
+        "faculty": "Islamic Studies",
+        "name": "Islamic Banking and Finance"
+      }
+    ],
+    "source_url": "https://stardomuniversity.edu.eu/undergraduate-programs/",
+    "source_note": "The page states 41 bachelor programs. One list entry is formatted as 'Bachelor of Accounting Bachelor of Sports Management'; this dataset separates the two titles but flags the source formatting for confirmation."
+  },
+  "program_durations": [
+    {
+      "level": "Bachelor's degree",
+      "standard_duration_semesters": 8
+    },
+    {
+      "level": "Higher Diploma",
+      "standard_duration_semesters": 3
+    },
+    {
+      "level": "Master's degree",
+      "standard_duration_semesters": 4
+    },
+    {
+      "level": "Doctoral degree (PhD)",
+      "standard_duration_semesters": 4
+    }
+  ],
+  "admissions": {
+    "general_process": [
+      "Submit the online application and select the desired academic program.",
+      "Upload the required documents through the online admission portal.",
+      "The Admissions Team reviews the application and supporting documents.",
+      "An online admission interview may be required for selected programs.",
+      "Successful applicants receive an official admission offer by email.",
+      "Pay the required tuition fees according to the approved payment schedule.",
+      "After payment confirmation and document verification, enrollment is completed."
+    ],
+    "documents_by_level": {
+      "undergraduate": [
+        "High School Certificate or Equivalent",
+        "Identification Document",
+        "Passport-sized Photograph"
+      ],
+      "masters": [
+        "Bachelor's Degree",
+        "Official Academic Transcript",
+        "Identification Document"
+      ],
+      "doctoral": [
+        "Master's Degree",
+        "Academic Transcript",
+        "Research Proposal (where applicable)"
+      ]
+    },
+    "application_document_examples": [
+      "High School Certificate or Equivalent",
+      "Bachelor's Degree (for Master's applicants)",
+      "Master's Degree (for Doctoral applicants)",
+      "Academic Transcripts",
+      "Valid Passport or National ID",
+      "Recent Passport-sized Photograph",
+      "English Language Certificate (if applicable)"
+    ],
+    "source_urls": [
+      "https://stardomuniversity.edu.eu/how-to-apply/",
+      "https://stardomuniversity.edu.eu/admission-requirements/"
+    ]
+  },
+  "tuition_fees": {
+    "currency": "USD",
+    "application_fee_one_time_non_refundable": 150,
+    "tuition_per_semester": 1000,
+    "estimated_total_by_level": [
+      {
+        "level": "Bachelor's Degree",
+        "semesters": 8,
+        "estimated_total": 8000
+      },
+      {
+        "level": "Higher Diploma",
+        "semesters": 3,
+        "estimated_total": 3000
+      },
+      {
+        "level": "Master's Degree",
+        "semesters": 4,
+        "estimated_total": 4000
+      },
+      {
+        "level": "Doctoral Degree (PhD)",
+        "semesters": 4,
+        "estimated_total": 4000
+      }
+    ],
+    "payment_notes": [
+      "Tuition is charged per semester.",
+      "Tuition is paid before the beginning of each semester upon course registration.",
+      "Students are not required to pay the full program tuition in advance.",
+      "Additional administrative or service fees may apply for specific programs or optional services.",
+      "Fees are subject to review and may be updated for future academic years."
+    ],
+    "payment_methods": [
+      "Bank Transfer",
+      "Credit and Debit Cards",
+      "Online Payment Gateways",
+      "International Payment Solutions"
+    ],
+    "source_url": "https://stardomuniversity.edu.eu/tuition-fees/"
+  },
+  "scholarships": {
+    "support_for_crisis_affected_countries": {
+      "discount_up_to_percent": 30,
+      "conditions": "Subject to the university's scholarship policies and eligibility criteria."
+    },
+    "initiative_types": [
+      "Merit-Based Scholarships",
+      "Social Responsibility Scholarships",
+      "Humanitarian Support Scholarships",
+      "Regional Educational Initiatives",
+      "Special Admission Campaigns",
+      "Strategic Partnership Scholarships",
+      "Professional Development Scholarships",
+      "Community Impact Initiatives"
+    ],
+    "possible_eligibility_criteria": [
+      "Academic Achievement",
+      "Country of Residence",
+      "Humanitarian Circumstances",
+      "Strategic Partnership Agreements",
+      "University Scholarship Initiatives",
+      "Program-Specific Requirements"
+    ],
+    "availability_note": "Scholarship opportunities are announced periodically and may vary by academic year, available funding, and partnerships. Each opportunity has its own terms and conditions.",
+    "source_url": "https://stardomuniversity.edu.eu/scholarships-financial-aid/"
+  },
+  "faq_facts": [
+    {
+      "question": "Is Stardom University online?",
+      "answer": "The university states that its learning experience is fully online, with learning materials and services accessed through digital platforms."
+    },
+    {
+      "question": "How many academic semesters are there each year?",
+      "answer": "The university may offer up to three academic semesters per year. Check the official calendar for program-specific dates."
+    },
+    {
+      "question": "Can students complete a degree faster?",
+      "answer": "Consecutive semesters may help eligible students progress sooner, subject to program requirements, course availability, and academic regulations."
+    },
+    {
+      "question": "What is the language of instruction?",
+      "answer": "It is determined by the individual program. Check the relevant program page or contact Admissions."
+    },
+    {
+      "question": "What qualifications does the university offer?",
+      "answer": "Bachelor's, Higher Diploma, Master's, and Doctoral (PhD) programs."
+    }
+  ],
+  "contact": {
+    "general_email": "info@stardomuniversity.edu.eu",
+    "departments": {
+      "Admission and Registration": "admission@stardomuniversity.edu.eu",
+      "Student Affairs": "affair@stardomuniversity.edu.eu",
+      "Finance Department": "finance@stardomuniversity.edu.eu",
+      "Human Resources": "hr@stardomuniversity.edu.eu",
+      "Information Technology": "it@stardomuniversity.edu.eu",
+      "Public Relations": "public@stardomuniversity.edu.eu"
+    },
+    "branches": [
+      {
+        "country": "Turkey",
+        "phone": [
+          "+90 516 162 1500",
+          "+90 552 682 2776"
+        ],
+        "address": "Sheila Plaza, M.350 St., Istanbul – Esenyurt 34517"
+      },
+      {
+        "country": "United States",
+        "phone": [
+          "+1 917 730 2050"
+        ],
+        "address": "2020 Main St, Suite 1200, Irvine, CA 92614, USA"
+      },
+      {
+        "country": "United Kingdom",
+        "phone": [
+          "+44 161 818 8893"
+        ],
+        "address": "86–90 Paul Street, London EC2A 4NE, UK"
+      },
+      {
+        "country": "Egypt",
+        "phone": [
+          "+20 2 2471 2219",
+          "+20 11 0031 7123"
+        ],
+        "address": "Office 71, Building 17, Al-Taqah Street, 8th District, Nasr City, Cairo"
+      }
+    ],
+    "source_url": "https://stardomuniversity.edu.eu/contact/"
+  },
+  "academic_calendar": {
+    "page_url": "https://stardomuniversity.edu.eu/home/academic-calendar/",
+    "status": "Page title and image are present, but calendar dates were not available in the extracted page text. Do not invent dates; refer users to the live calendar or Student Portal."
+  },
+  "source_pages": [
+    "https://stardomuniversity.edu.eu/",
+    "https://stardomuniversity.edu.eu/undergraduate-programs/",
+    "https://stardomuniversity.edu.eu/how-to-apply/",
+    "https://stardomuniversity.edu.eu/admission-requirements/",
+    "https://stardomuniversity.edu.eu/tuition-fees/",
+    "https://stardomuniversity.edu.eu/scholarships-financial-aid/",
+    "https://stardomuniversity.edu.eu/faqs/",
+    "https://stardomuniversity.edu.eu/home/academic-calendar/",
+    "https://stardomuniversity.edu.eu/contact/"
+  ]
+}
